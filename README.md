@@ -1,2 +1,2 @@
 # mini-calculadora
-Practica Github Desktop
+Práctica Github Desktop
